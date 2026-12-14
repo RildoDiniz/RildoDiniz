@@ -1,1 +1,11 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1E90FF&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Rildo+Diniz;I'm+37+years+old;I'm+from+Brazil;Data+Scientist;Be+Welcome!+:%29)](https://git.io/typing-svg)
+# Rildo M Diniz
+
+**Data Scientist | Python | Power BI | Business Intelligence**
+
+Olá! Sou o Rildo M Diniz, Cientista de Dados formado pela EBAC, com experiência em Business Intelligence e análise de dados em marketing.
+
+- Atualmente: Analista Sênior de Marketing & BI na MCM/Scania
+- Habilidades: Python, SQL, Power BI, Excel avançado (VBA, Power Query, DAX), automação de KPIs e dashboards
+- Projeto: [CursoPython — Python para Ciência de Dados](https://github.com/RildoDiniz/CursoPython)
+- LinkedIn: [linkedin.com/in/rildomdiniz](https://www.linkedin.com/in/rildomdiniz/)
+- E-mail: rildomdiniz@gmail.com
