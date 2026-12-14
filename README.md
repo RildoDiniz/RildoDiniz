@@ -6,6 +6,12 @@ Olá! Sou o Rildo M Diniz, Cientista de Dados formado pela EBAC, com experiênci
 
 - Atualmente: Analista Sênior de Marketing & BI na MCM/Scania
 - Habilidades: Python, SQL, Power BI, Excel avançado (VBA, Power Query, DAX), automação de KPIs e dashboards
-- Projeto: [CursoPython — Python para Ciência de Dados](https://github.com/RildoDiniz/CursoPython)
 - LinkedIn: [linkedin.com/in/rildomdiniz](https://www.linkedin.com/in/rildomdiniz/)
 - E-mail: rildomdiniz@gmail.com
+
+## Projetos
+
+- [Análise de Perfil de Clientes](https://github.com/RildoDiniz/analise-perfil-clientes) — quem são os clientes e se o número de filhos tem relação com o salário (correlação -0,058, praticamente nula)
+- [Análise de Pacientes — Semantix](https://github.com/RildoDiniz/analise-pacientes-semantix) — PCA, K-Means e Random Forest para prever satisfação (R² 0,29)
+- [Análise de Preços e Descontos](https://github.com/RildoDiniz/analise-precos-descontos) — preços e descontos por categoria e marca; Roupas tem o maior desconto médio (25,4%)
+- [CursoPython — Python para Ciência de Dados](https://github.com/RildoDiniz/CursoPython)
